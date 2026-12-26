@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,50:18181b,100:2e3013&height=200&section=header&text=Azeem%20Akram&fontSize=60&fontColor=c9e265&fontAlignY=36&desc=Principal%20Engineer%20%C2%B7%20Head%20of%20Engineering&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Azeem Akram, Principal Engineer and Head of Engineering" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5F3EE,55:E8E2D3,100:C9E265&height=190&section=header&text=Azeem%20Akram&fontSize=58&fontColor=141416&fontAlignY=40&desc=Principal%20Engineer%20%C2%B7%20Head%20of%20Engineering&descSize=18&descAlignY=64&animation=fadeIn" width="100%" alt="Azeem Akram, Principal Engineer and Head of Engineering" />
 
-<a href="https://www.azeemakram.com"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=3000&pause=900&color=C9E265&center=true&vCenter=true&width=720&lines=Head+of+Engineering+at+AlphaSquad+Technologies;Mobile+%C2%B7+SaaS+%C2%B7+AI-integrated+products;14%2B+years+%C2%B7+200%2B+projects+%C2%B7+18+products+live;Open+to+remote+and+relocation" alt="Head of Engineering at AlphaSquad Technologies. Mobile, SaaS and AI-integrated products." /></a>
+<a href="https://www.azeemakram.com#gh-light-mode-only"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=3000&pause=900&color=141416&center=true&vCenter=true&width=720&lines=Head+of+Engineering+at+AlphaSquad+Technologies;Mobile+%C2%B7+SaaS+%C2%B7+AI-integrated+products;14%2B+years+%C2%B7+200%2B+projects+%C2%B7+18+products+live;Open+to+remote+and+relocation#gh-light-mode-only" alt="Head of Engineering at AlphaSquad Technologies. Mobile, SaaS and AI-integrated products." /></a>
+<a href="https://www.azeemakram.com#gh-dark-mode-only"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=3000&pause=900&color=E8E2D3&center=true&vCenter=true&width=720&lines=Head+of+Engineering+at+AlphaSquad+Technologies;Mobile+%C2%B7+SaaS+%C2%B7+AI-integrated+products;14%2B+years+%C2%B7+200%2B+projects+%C2%B7+18+products+live;Open+to+remote+and+relocation#gh-dark-mode-only" alt="Head of Engineering at AlphaSquad Technologies. Mobile, SaaS and AI-integrated products." /></a>
 
-<a href="https://www.azeemakram.com"><img src="https://img.shields.io/badge/Website-azeemakram.com-c9e265?style=for-the-badge&labelColor=18181b&logo=googlechrome&logoColor=c9e265" /></a>
-<a href="https://www.linkedin.com/in/azeemakram"><img src="https://img.shields.io/badge/LinkedIn-azeemakram-c9e265?style=for-the-badge&labelColor=18181b&logo=linkedin&logoColor=c9e265" /></a>
-<a href="mailto:hello@azeemakram.com"><img src="https://img.shields.io/badge/Email-hello%40azeemakram.com-c9e265?style=for-the-badge&labelColor=18181b" /></a>
-<a href="mailto:azeemse517@gmail.com"><img src="https://img.shields.io/badge/Email-azeemse517%40gmail.com-c9e265?style=for-the-badge&labelColor=18181b&logo=gmail&logoColor=c9e265" /></a>
-<a href="https://calendly.com/azeemse517/30min"><img src="https://img.shields.io/badge/Calendly-Book%2030%20min-c9e265?style=for-the-badge&labelColor=18181b&logo=calendly&logoColor=c9e265" /></a>
+<a href="https://www.azeemakram.com"><img src="https://img.shields.io/badge/Website-azeemakram.com-C9E265?style=for-the-badge&labelColor=E8E2D3&logo=googlechrome&logoColor=141416" /></a>
+<a href="https://www.linkedin.com/in/azeemakram"><img src="https://img.shields.io/badge/LinkedIn-azeemakram-C9E265?style=for-the-badge&labelColor=E8E2D3&logo=linkedin&logoColor=141416" /></a>
+<a href="mailto:hello@azeemakram.com"><img src="https://img.shields.io/badge/Email-hello%40azeemakram.com-C9E265?style=for-the-badge&labelColor=E8E2D3" /></a>
+<a href="mailto:azeemse517@gmail.com"><img src="https://img.shields.io/badge/Email-azeemse517%40gmail.com-C9E265?style=for-the-badge&labelColor=E8E2D3&logo=gmail&logoColor=141416" /></a>
+<a href="https://calendly.com/azeemse517/30min"><img src="https://img.shields.io/badge/Calendly-Book%2030%20min-C9E265?style=for-the-badge&labelColor=E8E2D3&logo=calendly&logoColor=141416" /></a>
 
 </div>
 
@@ -56,7 +57,7 @@ Most of this code is client-owned and private, so here is what it does rather th
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?theme=dark&i=react,flutter,swift,kotlin,nextjs,ts,nodejs,express,laravel,postgres,mongodb,mysql,redis,firebase,aws,docker,nginx,githubactions" />
+  <img src="https://skillicons.dev/icons?theme=light&i=react,flutter,swift,kotlin,nextjs,ts,nodejs,express,laravel,postgres,mongodb,mysql,redis,firebase,aws,docker,nginx,githubactions" />
 </p>
 
 - **Mobile:** React Native (New Architecture), Flutter, Swift, Kotlin, offline-first sync, in-app purchases, push notifications, App Store and Google Play release
@@ -86,4 +87,4 @@ Most of this code is client-owned and private, so here is what it does rather th
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e3013,50:18181b,100:0a0a0b&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C9E265,45:E8E2D3,100:F5F3EE&height=14&section=footer" width="100%" alt="" />
