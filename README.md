@@ -7,6 +7,7 @@
 
 <a href="https://www.azeemakram.com"><img src="https://img.shields.io/badge/Website-azeemakram.com-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/azeemakram"><img src="https://img.shields.io/badge/LinkedIn-azeemakram-2f81f7?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:hello@azeemakram.com"><img src="https://img.shields.io/badge/Email-hello%40azeemakram.com-6f42c1?style=flat-square" /></a>
 <a href="mailto:azeemse517@gmail.com"><img src="https://img.shields.io/badge/Email-azeemse517%40gmail.com-d73a49?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://calendly.com/azeemse517/30min"><img src="https://img.shields.io/badge/Calendly-Book%2030%20min-006bff?style=flat-square&logo=calendly&logoColor=white" /></a>
 
@@ -82,6 +83,6 @@ Most of this code is client-owned and private, so here is what it does rather th
 
 <br/>
 
-**Hiring, or need a product built?** [azeemse517@gmail.com](mailto:azeemse517@gmail.com) · [Book a 30-minute call](https://calendly.com/azeemse517/30min) · [LinkedIn](https://www.linkedin.com/in/azeemakram) · [azeemakram.com](https://www.azeemakram.com)
+**Hiring, or need a product built?** [hello@azeemakram.com](mailto:hello@azeemakram.com) · [azeemse517@gmail.com](mailto:azeemse517@gmail.com) · [Book a 30-minute call](https://calendly.com/azeemse517/30min) · [LinkedIn](https://www.linkedin.com/in/azeemakram) · [azeemakram.com](https://www.azeemakram.com)
 
 </div>
