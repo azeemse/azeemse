@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" fill="none">
+<style>
+text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}
+.up{opacity:0;animation:up .8s cubic-bezier(.16,1,.3,1) forwards;}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+
+    .run{stroke-dasharray:700;stroke-dashoffset:700;animation:run 6s cubic-bezier(.65,0,.35,1) infinite}
+    @keyframes run{0%{stroke-dashoffset:700}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-700}}
+    .node{animation:node 6s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes node{0%,8%{fill:#FFFFFF}14%,88%{fill:#C9E265}100%{fill:#FFFFFF}}
+    </style>
+<rect x=".5" y=".5" width="839" height="229" rx="20" fill="#F5F3EE" stroke="#DDD9CF"/>
+<line x1="105" y1="70" x2="735" y2="70" stroke="#DDD9CF" stroke-width="4" stroke-linecap="round"/>
+<line class="run" x1="105" y1="70" x2="735" y2="70" stroke="#141416" stroke-width="4" stroke-linecap="round"/>
+<circle class="node" style="animation-delay:0.0s" cx="105" cy="70" r="22" fill="#FFFFFF" stroke="#141416" stroke-width="2.5"/>
+<text x="105" y="75" font-size="13" font-weight="750" fill="#141416" text-anchor="middle" letter-spacing="0" >01</text>
+<g class="up" style="animation-delay:0.2s"><text x="105" y="130" font-size="20" font-weight="700" fill="#141416" text-anchor="middle" letter-spacing="-0.3" >Scope</text><text x="105" y="160" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >Smallest version that</text><text x="105" y="180" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >proves the business case</text></g>
+<circle class="node" style="animation-delay:0.8s" cx="315" cy="70" r="22" fill="#FFFFFF" stroke="#141416" stroke-width="2.5"/>
+<text x="315" y="75" font-size="13" font-weight="750" fill="#141416" text-anchor="middle" letter-spacing="0" >02</text>
+<g class="up" style="animation-delay:0.35s"><text x="315" y="130" font-size="20" font-weight="700" fill="#141416" text-anchor="middle" letter-spacing="-0.3" >Architect</text><text x="315" y="160" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >Practical over clever,</text><text x="315" y="180" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >and documented</text></g>
+<circle class="node" style="animation-delay:1.6s" cx="525" cy="70" r="22" fill="#FFFFFF" stroke="#141416" stroke-width="2.5"/>
+<text x="525" y="75" font-size="13" font-weight="750" fill="#141416" text-anchor="middle" letter-spacing="0" >03</text>
+<g class="up" style="animation-delay:0.5s"><text x="525" y="130" font-size="20" font-weight="700" fill="#141416" text-anchor="middle" letter-spacing="-0.3" >Ship</text><text x="525" y="160" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >Real users decide</text><text x="525" y="180" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >what gets built next</text></g>
+<circle class="node" style="animation-delay:2.4000000000000004s" cx="735" cy="70" r="22" fill="#FFFFFF" stroke="#141416" stroke-width="2.5"/>
+<text x="735" y="75" font-size="13" font-weight="750" fill="#141416" text-anchor="middle" letter-spacing="0" >04</text>
+<g class="up" style="animation-delay:0.6499999999999999s"><text x="735" y="130" font-size="20" font-weight="700" fill="#141416" text-anchor="middle" letter-spacing="-0.3" >Review</text><text x="735" y="160" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >AI speeds delivery;</text><text x="735" y="180" font-size="13" font-weight="450" fill="#5C5B56" text-anchor="middle" letter-spacing="0" >people keep quality high</text></g>
+</svg>
