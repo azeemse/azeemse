@@ -1,15 +1,14 @@
 <div align="center">
 
-# Azeem Akram
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00497F,50:006DBD,100:2F81F7&height=200&section=header&text=Azeem%20Akram&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Principal%20Engineer%20%C2%B7%20Head%20of%20Engineering&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Azeem Akram, Principal Engineer and Head of Engineering" />
 
-### Principal Engineer · Head of Engineering at AlphaSquad Technologies
-**Mobile, full-stack and AI-integrated products, from architecture to App Store**
+<a href="https://www.azeemakram.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Head+of+Engineering+at+AlphaSquad+Technologies;Mobile+%C2%B7+SaaS+%C2%B7+AI-integrated+products;14%2B+years+%C2%B7+200%2B+projects+%C2%B7+18+products+live;Open+to+remote+and+relocation" alt="Head of Engineering at AlphaSquad Technologies. Mobile, SaaS and AI-integrated products." /></a>
 
-<a href="https://www.azeemakram.com"><img src="https://img.shields.io/badge/Website-azeemakram.com-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/azeemakram"><img src="https://img.shields.io/badge/LinkedIn-azeemakram-2f81f7?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:hello@azeemakram.com"><img src="https://img.shields.io/badge/Email-hello%40azeemakram.com-6f42c1?style=flat-square" /></a>
-<a href="mailto:azeemse517@gmail.com"><img src="https://img.shields.io/badge/Email-azeemse517%40gmail.com-d73a49?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://calendly.com/azeemse517/30min"><img src="https://img.shields.io/badge/Calendly-Book%2030%20min-006bff?style=flat-square&logo=calendly&logoColor=white" /></a>
+<a href="https://www.azeemakram.com"><img src="https://img.shields.io/badge/Website-azeemakram.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/azeemakram"><img src="https://img.shields.io/badge/LinkedIn-azeemakram-2f81f7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:hello@azeemakram.com"><img src="https://img.shields.io/badge/Email-hello%40azeemakram.com-6f42c1?style=for-the-badge" /></a>
+<a href="mailto:azeemse517@gmail.com"><img src="https://img.shields.io/badge/Email-azeemse517%40gmail.com-d73a49?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://calendly.com/azeemse517/30min"><img src="https://img.shields.io/badge/Calendly-Book%2030%20min-006bff?style=for-the-badge&logo=calendly&logoColor=white" /></a>
 
 </div>
 
@@ -33,7 +32,7 @@ My strongest work happens where a business problem, the system design and AI all
 
 ---
 
-## Selected work
+## 🏆 Selected work
 
 Most of this code is client-owned and private, so here is what it does rather than a link to it.
 
@@ -46,7 +45,7 @@ Most of this code is client-owned and private, so here is what it does rather th
 
 ---
 
-## AI-integrated engineering
+## 🤖 AI-integrated engineering
 
 - **In products:** LLM features in live mobile apps (vision, structured extraction, AI reports), RAG and vector search, agents with tool calling, Model Context Protocol (MCP) servers.
 - **In delivery:** Claude Code is part of how my team ships, with human review on every merge.
@@ -54,7 +53,7 @@ Most of this code is client-owned and private, so here is what it does rather th
 
 ---
 
-## Stack
+## 🛠️ Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,flutter,swift,kotlin,nextjs,ts,nodejs,express,laravel,postgres,mongodb,mysql,redis,firebase,aws,docker,nginx,githubactions" />
@@ -68,7 +67,7 @@ Most of this code is client-owned and private, so here is what it does rather th
 
 ---
 
-## How I work
+## 🧭 How I work
 
 1. **Scope before code.** Find the smallest version that proves the business case.
 2. **Architecture that the team can carry.** Practical over clever, and documented.
@@ -86,3 +85,5 @@ Most of this code is client-owned and private, so here is what it does rather th
 **Hiring, or need a product built?** [hello@azeemakram.com](mailto:hello@azeemakram.com) · [azeemse517@gmail.com](mailto:azeemse517@gmail.com) · [Book a 30-minute call](https://calendly.com/azeemse517/30min) · [LinkedIn](https://www.linkedin.com/in/azeemakram) · [azeemakram.com](https://www.azeemakram.com)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:006DBD,100:00497F&height=120&section=footer" width="100%" alt="" />
