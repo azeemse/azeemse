@@ -20,17 +20,56 @@
 
 ### Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?theme=light&perline=9&i=react,flutter,swift,kotlin,nextjs,ts,nodejs,express,laravel,postgres,mongodb,mysql,redis,firebase,aws,docker,nginx,githubactions" />
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=react&theme=light" width="46" height="46" alt="React Native" /><br /><sub><b>React Native</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=flutter&theme=light" width="46" height="46" alt="Flutter" /><br /><sub><b>Flutter</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=swift&theme=light" width="46" height="46" alt="Swift" /><br /><sub><b>Swift</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=kotlin&theme=light" width="46" height="46" alt="Kotlin" /><br /><sub><b>Kotlin</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="46" height="46" alt="Next.js" /><br /><sub><b>Next.js</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=ts&theme=light" width="46" height="46" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="46" height="46" alt="Node.js" /><br /><sub><b>Node.js</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=express&theme=light" width="46" height="46" alt="Express" /><br /><sub><b>Express</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=laravel&theme=light" width="46" height="46" alt="Laravel" /><br /><sub><b>Laravel</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="46" height="46" alt="PostgreSQL" /><br /><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=mongodb&theme=light" width="46" height="46" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=mysql&theme=light" width="46" height="46" alt="MySQL" /><br /><sub><b>MySQL</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=redis&theme=light" width="46" height="46" alt="Redis" /><br /><sub><b>Redis</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=firebase&theme=light" width="46" height="46" alt="Firebase" /><br /><sub><b>Firebase</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=aws&theme=light" width="46" height="46" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=docker&theme=light" width="46" height="46" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=nginx&theme=light" width="46" height="46" alt="Nginx" /><br /><sub><b>Nginx</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="46" height="46" alt="CI/CD" /><br /><sub><b>CI/CD</b></sub></td>
+</tr>
+</table>
+</div>
 
-<details>
+### AI tools
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claude-color.png" width="46" height="46" alt="Claude API" /><br /><sub><b>Claude API</b></sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claudecode-color.png" width="46" height="46" alt="Claude Code" /><br /><sub><b>Claude Code</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="46" height="46" alt="OpenAI API" /></picture><br /><sub><b>OpenAI API</b></sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png" width="46" height="46" alt="Gemini API" /><br /><sub><b>Gemini API</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/mcp.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/mcp.png" width="46" height="46" alt="MCP" /></picture><br /><sub><b>MCP</b></sub></td>
+</tr>
+</table>
+</div>
+
+<details open>
 <summary><b>Full stack list</b></summary>
 
 - **Mobile:** React Native (New Architecture), Flutter, Swift, Kotlin, offline-first sync, in-app purchases, push notifications, App Store and Google Play release
 - **Web and backend:** React, Next.js, TypeScript, Node.js, Laravel, REST, GraphQL, Socket.io, multi-tenant SaaS architecture
 - **Data and cloud:** PostgreSQL, MongoDB, MySQL, Redis, Firestore, AWS (EC2, S3, IAM, SES), Docker, Nginx, CI/CD
-- **AI:** Claude API, OpenAI API, Gemini API, Claude Code, MCP, RAG, vector databases, agents and tool calling
+- **AI tools:** Claude API, Claude Code, OpenAI API, Gemini API, MCP, RAG, vector databases, AI agents and tool calling, CodeRabbit AI code review
 - **Payments:** Stripe subscriptions, HyperPay, URWAY, RevenueCat
 
 </details>
