@@ -54,18 +54,27 @@
 <div align="center">
 <table>
 <tr>
-<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claude-color.png" width="46" height="46" alt="Claude API" /><br /><sub><b>Claude API</b></sub></td>
-<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claudecode-color.png" width="46" height="46" alt="Claude Code" /><br /><sub><b>Claude Code</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/claude-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claude-color.png" width="46" height="46" alt="Claude API" /></picture><br /><sub><b>Claude API</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/claudecode-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claudecode-color.png" width="46" height="46" alt="Claude Code" /></picture><br /><sub><b>Claude Code</b></sub></td>
 <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="46" height="46" alt="OpenAI API" /></picture><br /><sub><b>OpenAI API</b></sub></td>
-<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png" width="46" height="46" alt="Gemini API" /><br /><sub><b>Gemini API</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/gemini-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png" width="46" height="46" alt="Gemini API" /></picture><br /><sub><b>Gemini API</b></sub></td>
 <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/mcp.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/mcp.png" width="46" height="46" alt="MCP" /></picture><br /><sub><b>MCP</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/githubcopilot.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/githubcopilot.png" width="46" height="46" alt="GitHub Copilot" /></picture><br /><sub><b>GitHub Copilot</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/n8n-color.png" width="46" height="46" alt="n8n" /><br /><sub><b>n8n</b></sub></td>
-<td align="center" width="112"><img src="./assets/ai-automation.svg" width="46" height="46" alt="Workflow automation" /><br /><sub><b>Automation</b></sub></td>
-<td align="center" width="112"><img src="./assets/ai-rag.svg" width="46" height="46" alt="RAG" /><br /><sub><b>RAG</b></sub></td>
-<td align="center" width="112"><img src="./assets/ai-vector.svg" width="46" height="46" alt="Vector databases" /><br /><sub><b>Vector DBs</b></sub></td>
-<td align="center" width="112"><img src="./assets/ai-agents.svg" width="46" height="46" alt="AI agents" /><br /><sub><b>AI Agents</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/cursor.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cursor.png" width="46" height="46" alt="Cursor" /></picture><br /><sub><b>Cursor</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/n8n-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/n8n-color.png" width="46" height="46" alt="n8n" /></picture><br /><sub><b>n8n</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/make-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/make-color.png" width="46" height="46" alt="Make" /></picture><br /><sub><b>Make</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/zapier-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/zapier-color.png" width="46" height="46" alt="Zapier" /></picture><br /><sub><b>Zapier</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/langchain-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/langchain-color.png" width="46" height="46" alt="LangChain" /></picture><br /><sub><b>LangChain</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/langgraph-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/langgraph-color.png" width="46" height="46" alt="LangGraph" /></picture><br /><sub><b>LangGraph</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/llamaindex-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/llamaindex-color.png" width="46" height="46" alt="LlamaIndex" /></picture><br /><sub><b>LlamaIndex</b></sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/crewai-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/crewai-color.png" width="46" height="46" alt="CrewAI" /></picture><br /><sub><b>CrewAI</b></sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/qdrant-icon.svg" height="46" alt="Qdrant" /><br /><sub><b>Qdrant</b></sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/chroma.svg" height="46" alt="Chroma" /><br /><sub><b>Chroma</b></sub></td>
+<td align="center" width="112"><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="46" alt="pgvector" /><br /><sub><b>pgvector</b></sub></td>
 </tr>
 </table>
 </div>
@@ -76,7 +85,7 @@
 - **Mobile:** React Native (New Architecture), Flutter, Swift, Kotlin, offline-first sync, in-app purchases, push notifications, App Store and Google Play release
 - **Web and backend:** React, Next.js, TypeScript, Node.js, Laravel, REST, GraphQL, Socket.io, multi-tenant SaaS architecture
 - **Data and cloud:** PostgreSQL, MongoDB, MySQL, Redis, Firestore, AWS (EC2, S3, IAM, SES), Docker, Nginx, CI/CD
-- **AI tools and expertise:** Claude API, Claude Code, OpenAI API, Gemini API, MCP, n8n, workflow and business automation, RAG, vector databases, AI agents and tool calling, CodeRabbit AI code review
+- **AI tools and expertise:** Claude API, Claude Code, OpenAI API, Gemini API, MCP, GitHub Copilot, Cursor, n8n, Make, Zapier, workflow and business automation, LangChain, LangGraph, LlamaIndex, CrewAI, RAG, vector databases (Pinecone, Qdrant, Chroma, pgvector), AI agents and tool calling, CodeRabbit AI code review
 - **Payments:** Stripe subscriptions, HyperPay, URWAY, RevenueCat
 
 </details>
