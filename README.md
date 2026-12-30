@@ -49,7 +49,7 @@
 </table>
 </div>
 
-### AI tools
+### AI tools and expertise
 
 <div align="center">
 <table>
@@ -60,6 +60,13 @@
 <td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png" width="46" height="46" alt="Gemini API" /><br /><sub><b>Gemini API</b></sub></td>
 <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/mcp.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/mcp.png" width="46" height="46" alt="MCP" /></picture><br /><sub><b>MCP</b></sub></td>
 </tr>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/n8n-color.png" width="46" height="46" alt="n8n" /><br /><sub><b>n8n</b></sub></td>
+<td align="center" width="112"><img src="./assets/ai-automation.svg" width="46" height="46" alt="Workflow automation" /><br /><sub><b>Automation</b></sub></td>
+<td align="center" width="112"><img src="./assets/ai-rag.svg" width="46" height="46" alt="RAG" /><br /><sub><b>RAG</b></sub></td>
+<td align="center" width="112"><img src="./assets/ai-vector.svg" width="46" height="46" alt="Vector databases" /><br /><sub><b>Vector DBs</b></sub></td>
+<td align="center" width="112"><img src="./assets/ai-agents.svg" width="46" height="46" alt="AI agents" /><br /><sub><b>AI Agents</b></sub></td>
+</tr>
 </table>
 </div>
 
@@ -69,7 +76,7 @@
 - **Mobile:** React Native (New Architecture), Flutter, Swift, Kotlin, offline-first sync, in-app purchases, push notifications, App Store and Google Play release
 - **Web and backend:** React, Next.js, TypeScript, Node.js, Laravel, REST, GraphQL, Socket.io, multi-tenant SaaS architecture
 - **Data and cloud:** PostgreSQL, MongoDB, MySQL, Redis, Firestore, AWS (EC2, S3, IAM, SES), Docker, Nginx, CI/CD
-- **AI tools:** Claude API, Claude Code, OpenAI API, Gemini API, MCP, RAG, vector databases, AI agents and tool calling, CodeRabbit AI code review
+- **AI tools and expertise:** Claude API, Claude Code, OpenAI API, Gemini API, MCP, n8n, workflow and business automation, RAG, vector databases, AI agents and tool calling, CodeRabbit AI code review
 - **Payments:** Stripe subscriptions, HyperPay, URWAY, RevenueCat
 
 </details>
